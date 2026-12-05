@@ -1,9 +1,8 @@
-// Paste each project's live URL between the quotes.
-// Empty values fall back to your GitHub profile.
+// Paste a project URL between its quotation marks. Empty values open the local preview.
 window.projectLinks = {
   "finance-management-system": "",
   "cybersecurity-monitoring": "",
-  "e-commerce": "",
+  "e-commence": "",
   "food-delivery": "",
   "recruitment": "",
   "rental-property": "",
