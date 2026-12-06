@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keli — Ernest Kekeli Wemegah</title>
+<meta name="description" content="Ernest Kekeli Wemegah (Keli) — ICT & cybersecurity professional and web developer in Accra, Ghana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__count"><span id="loadNum">0</span>%</div>
+  <div class="loader__bar"><i id="loadBar"></i></div>
+</div>
+
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Keli — back to top">keli<span>.</span></a>
+  <nav aria-label="Main">
+    <ul class="nav__links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#connect">Connect</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a href="#contact" class="btn btn--primary btn--sm magnetic">Hire me</a>
+</header>
+
+<main id="top">
+
+<!-- 01 HERO -->
+<section class="hero" id="hero">
+  <canvas class="hero__gl" id="gl" aria-hidden="true"></canvas>
+  <div class="hero__inner wrap">
+    <div class="hero__copy">
+      <p class="hero__hi reveal-line"><span>Hi, I'm Keli —</span></p>
+      <h1 class="hero__name">
+        <span class="mask"><span class="line">Ernest Kekeli</span></span>
+        <span class="mask"><span class="line">Wemegah<em>.</em></span></span>
+      </h1>
+      <p class="hero__lead fade-in">ICT &amp; cybersecurity professional and web developer. I keep networks secure, systems compliant with ISO standards, and ship web apps people actually use.</p>
+      <div class="hero__ctas fade-in">
+        <a href="#work" class="btn btn--primary magnetic">View my work</a>
+        <a href="assets/Ernest_Kekeli_Wemegah_CV.pdf" class="btn btn--ghost" download>Download CV</a>
+      </div>
+      <ul class="chips fade-in" aria-label="ISO standards trained in">
+        <li>ISO 27001</li><li>ISO 27033</li><li>ISO 20000-1</li><li>ISO 22301</li><li>ISO 9001</li>
+      </ul>
+    </div>
+    <div class="hero__stage" id="heroStage">
+      <div class="card3d" id="heroCard">
+        <img src="assets/me-full.webp" alt="Ernest Kekeli Wemegah" width="720" height="1080">
+        <div class="card3d__shine"></div>
+      </div>
+      <div class="badge" id="heroBadge"><i></i>IT &amp; cybersecurity professional</div>
+    </div>
+  </div>
+  <a href="#work" class="scrollcue" aria-label="Scroll to work"><span></span>Scroll</a>
+</section>
+
+<!-- 02 WORK -->
+<section class="work" id="work">
+  <div class="work__banner">
+    <img src="assets/work-bg.webp" alt="" class="work__bg" id="workBg" width="736" height="736">
+    <div class="work__shade"></div>
+    <div class="wrap work__head">
+      <h2 class="h2 split">Selected work</h2>
+      <p class="lead fade-up">Eight builds across finance, commerce, security and people tools. Click any project to open it.</p>
+    </div>
+  </div>
+  <div class="rail" id="rail">
+    <div class="rail__track" id="railTrack">
+      <!-- cards injected by main.js from PROJECTS -->
+    </div>
+    <div class="rail__count wrap" aria-hidden="true"><span id="railNow">01</span> / 08</div>
+  </div>
+</section>
+
+<!-- 03 ABOUT -->
+<section class="about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__photos">
+      <figure class="about__full" id="aboutFull"><img src="assets/hero.webp" alt="Keli's workspace: a laptop on a lit desk" width="736" height="1180" loading="lazy"></figure>
+      <figure class="about__portrait" id="aboutPortrait"><img src="assets/me-portrait.webp" alt="Portrait of Ernest Kekeli Wemegah" width="528" height="506" loading="lazy"></figure>
+    </div>
+    <div class="about__copy">
+      <h2 class="h2 split">About me</h2>
+      <p class="lead fade-up">I hold an HND in Information &amp; Communication Technology from Ho Technical University and keep training in cybersecurity and ISO management standards. At the University of Health and Allied Sciences I maintain the campus network, support staff and students, and help monitor traffic for threats. On the side I design and deploy websites, web apps and APIs.</p>
+      <ol class="timeline" id="timeline">
+        <li class="fade-up"><span class="mono">2022 – now</span><div><b>ICT Assistant / Intern</b><small>University of Health and Allied Sciences</small></div></li>
+        <li class="fade-up"><span class="mono">Ongoing</span><div><b>Developer (freelance)</b><small>Websites, web apps, APIs, CI/CD</small></div></li>
+        <li class="fade-up"><span class="mono">2025</span><div><b>Debt Recovery &amp; Admin Support</b><small>Elih-Plus Microfinance</small></div></li>
+        <li class="fade-up"><span class="mono">2017</span><div><b>Cafe Admin / IT Support</b><small>Proton Cybercafe, Accra</small></div></li>
+        <i class="timeline__line" id="tlLine" aria-hidden="true"></i>
+      </ol>
+      <p class="about__skills fade-up"><b>Skills</b> Linux · SQL · MongoDB · Python automation · Splunk &amp; Chronicle SIEM · Figma · Agile/Scrum<br><b>Languages</b> English (fluent) · German, French, Arabic, Spanish (basic)</p>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Certifications">
+    <div class="marquee__track">
+      <span>Google Cybersecurity Certificate</span><span>Mastercard Cybersecurity Simulation</span><span>ISO/IEC 27001 ISMS</span><span>ISO/IEC 27033 Network Security</span><span>ISO 20000-1 ITSM</span><span>ISO 22301 BCMS</span><span>ISO 9001:2026 QMS</span><span>ALX AI Career Essentials</span><span>IBM AI &amp; Data Literacy</span>
+      <span aria-hidden="true">Google Cybersecurity Certificate</span><span aria-hidden="true">Mastercard Cybersecurity Simulation</span><span aria-hidden="true">ISO/IEC 27001 ISMS</span><span aria-hidden="true">ISO/IEC 27033 Network Security</span><span aria-hidden="true">ISO 20000-1 ITSM</span><span aria-hidden="true">ISO 22301 BCMS</span><span aria-hidden="true">ISO 9001:2026 QMS</span><span aria-hidden="true">ALX AI Career Essentials</span><span aria-hidden="true">IBM AI &amp; Data Literacy</span>
+    </div>
+  </div>
+</section>
+
+<!-- 04 CONNECT -->
+<section class="connect" id="connect">
+  <img src="assets/connect-bg.webp" alt="" class="connect__bg" id="connectBg">
+  <div class="wrap connect__grid">
+    <div>
+      <h2 class="h2 h2--xl split">Let's connect</h2>
+      <p class="lead fade-up">Follow what I build and break — or reach out directly.</p>
+    </div>
+    <div class="glass-stage" id="glassStage">
+      <article class="glass" id="glass">
+        <div class="glass__shine" id="glassShine"></div>
+        <header class="glass__head">
+          <img src="assets/me-portrait.webp" alt="" width="96" height="96">
+          <div><h3>@keli001</h3><p>Ernest Kekeli Wemegah</p><small>ICT · Cybersecurity · Developer</small></div>
+        </header>
+        <dl class="glass__stats">
+          <div><dt>8</dt><dd>projects</dd></div><div><dt>5</dt><dd>ISO standards</dd></div><div><dt>5</dt><dd>languages</dd></div>
+        </dl>
+        <ul class="glass__links">
+          <li><a href="https://www.linkedin.com/in/keli001" target="_blank" rel="noopener noreferrer" class="ext"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>linkedin.com/in/keli001</a></li>
+          <li><a href="https://github.com/Keli-1" target="_blank" rel="noopener noreferrer" class="ext"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>github.com/Keli-1</a></li>
+          <li><a href="https://tryhackme.com/p/ernestwemegah" target="_blank" rel="noopener noreferrer" class="ext"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>tryhackme.com/p/ernestwemegah</a></li>
+          <li><a href="mailto:ernestwemegah@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>ernestwemegah@gmail.com</a></li>
+          <li><a href="tel:+233245057677"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+233 245 057 677</a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 05 CONTACT -->
+<section class="contact" id="contact">
+  <div class="wrap contact__grid">
+    <div class="key-stage" id="keyStage">
+      <img src="assets/contact-key.webp" alt="Glass Enter key with a tiny developer workspace inside" id="keyImg" width="736" height="1298" loading="lazy">
+    </div>
+    <div class="contact__copy">
+      <h2 class="h2 split">Got a project? Press Enter.</h2>
+      <p class="lead fade-up">Security reviews, ISO readiness, IT support or a new web app — send a note and I'll reply within two working days.</p>
+      <form class="form fade-up" id="form" novalidate>
+        <label>Your name<input name="name" autocomplete="name" required placeholder="Ama Mensah"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@company.com"></label>
+        <label>Message<textarea name="message" rows="5" required placeholder="Tell me about your project…"></textarea></label>
+        <p class="form__err" id="formErr" role="alert"></p>
+        <button class="btn btn--primary magnetic" type="submit">Send message <kbd>⏎</kbd></button>
+      </form>
+      <ul class="direct fade-up">
+        <li>ernestwemegah@gmail.com</li><li>+233 245 057 677 · +233 506 160 144</li><li>Accra, Greater Accra Region, Ghana</li>
+      </ul>
+    </div>
+  </div>
+  <footer class="foot wrap"><span>© 2026 Ernest Kekeli Wemegah</span><a href="#top">Back to top ↑</a></footer>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="project-links.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
