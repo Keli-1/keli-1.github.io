@@ -9,6 +9,8 @@ const PROJECTS = [
   ['rental-property','Rental Property','Web app · Real estate'],
   ['management-system','Management System','Web app · Operations'],
   ['social-media','Social Media App','Web app · Community'],
+  ['learning-platform','Learning Platform','Web app · Education'],
+  ['ai-chat','AI Chat Assistant','Web app · AI'],
 ];
 const links = window.projectLinks || {};
 const framed = window.self !== window.top; // inside a preview frame, let the host open links

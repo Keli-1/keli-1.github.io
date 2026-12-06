@@ -7,5 +7,7 @@ window.projectLinks = {
   "recruitment": "https://keli-hireloop.onrender.com",
   "rental-property": "https://keli-nestfinder.onrender.com",
   "management-system": "https://keli-carepoint.onrender.com",
-  "social-media": "https://keli-circle-social.onrender.com"
+  "social-media": "https://keli-circle-social.onrender.com",
+  "learning-platform": "https://keli-learnhub.onrender.com",
+  "ai-chat": "https://keli-novachat.onrender.com"
 };
