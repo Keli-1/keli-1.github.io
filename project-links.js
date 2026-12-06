@@ -1,12 +1,11 @@
-// Paste each project's live URL between the quotes.
-// Empty values fall back to your GitHub profile.
+// Live demo links for each project card (hosted free on Render; first load after a quiet spell takes up to a minute).
 window.projectLinks = {
-  "finance-management-system": "",
-  "cybersecurity-monitoring": "",
-  "e-commerce": "",
-  "food-delivery": "",
-  "recruitment": "",
-  "rental-property": "",
-  "management-system": "",
-  "social-media": ""
+  "finance-management-system": "https://keli-ledgerly.onrender.com",
+  "cybersecurity-monitoring": "https://keli-sentinel-siem.onrender.com",
+  "e-commerce": "https://keli-shopverse.onrender.com",
+  "food-delivery": "https://keli-chowgo.onrender.com",
+  "recruitment": "https://keli-hireloop.onrender.com",
+  "rental-property": "https://keli-nestfinder.onrender.com",
+  "management-system": "https://keli-carepoint.onrender.com",
+  "social-media": "https://keli-circle-social.onrender.com"
 };
