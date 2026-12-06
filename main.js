@@ -19,6 +19,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 
 // ---------- Project cards ----------
 const track = document.getElementById('railTrack');
+const totalEl = document.getElementById('railTotal');
+if (totalEl) totalEl.textContent = String(PROJECTS.length).padStart(2, '0');
 track.innerHTML = PROJECTS.map(([slug,title,tag],i) => {
   const url = (links[slug] || '').trim() || FALLBACK;
   return `<a class="pcard" href="${esc(url)}"${framed ? '' : ' target="_blank"'} rel="noopener noreferrer" aria-label="Open project: ${esc(title)}">
@@ -155,7 +157,7 @@ if (reduce || !hasGSAP) {
     const dist = () => track.scrollWidth - innerWidth;
     const slide = gsap.to(track, { x: () => -dist(), ease: 'none',
       scrollTrigger: { trigger: '#rail', start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true, anticipatePin: 1,
-        onUpdate: s => { document.getElementById('railNow').textContent = String(Math.min(8, Math.floor(s.progress * 7.999) + 1)).padStart(2, '0'); } } });
+        onUpdate: s => { const n = PROJECTS.length; document.getElementById('railNow').textContent = String(Math.min(n, Math.floor(s.progress * (n - .001)) + 1)).padStart(2, '0'); } } });
     cards.forEach(c => gsap.fromTo(c, { rotationY: -32, z: -160, autoAlpha: .45 }, { rotationY: 0, z: 0, autoAlpha: 1, ease: 'none',
       scrollTrigger: { trigger: c, containerAnimation: slide, start: 'left 100%', end: 'left 55%', scrub: true } }));
   });
